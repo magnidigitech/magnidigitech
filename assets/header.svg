@@ -44,11 +44,12 @@
     Co-Founder at Magni Digitech
   </text>
 
-  <!-- Minimal Architectural Monogram on Right -->
+  <!-- Official Magni Digitech Logo on Right -->
   <g transform="translate(748, 56)">
     <rect x="0" y="0" width="108" height="108" rx="14" fill="#0F172A" stroke="#2A3B5C" stroke-width="1.5"/>
-    <path d="M26 36 L44 74 L62 36" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M52 36 L70 74 L84 46" fill="none" stroke="#60A5FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <line x1="26" y1="86" x2="82" y2="86" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+    <g transform="translate(8, 8) scale(0.0184)" fill-rule="evenodd" clip-rule="evenodd">
+      <path fill="#C2302A" d="M1625.8 1708.29l-348.09 -439.43c-51.09,19.05 -55.03,31.58 -87.96,75.26 -87.28,115.76 -107.52,126.83 -199.95,279.87 -635,1051.33 72.94,2560.37 1416.73,2621.4l-1.21 -403.49c-927.78,-82.98 -1464.94,-984.65 -1159.15,-1820.44l40.93 -71.81c84.81,78.31 273.58,376.63 358.86,416.47l350.7 -437.47 0.39 1468.07 404.31 2.89 5.27 -2638.01 -53.91 52.35c-19.53,23.3 -28,36.97 -49.36,63.31 -97.62,120.39 -623.23,793.63 -677.56,831.04z"/>
+      <path fill="#FFCC29" d="M2595.15 3400.22l406.78 -1.87 2.76 -2140.88c246,74.39 498.64,318.8 632.93,529.16 524.17,821.1 -3.74,1977.69 -1040.01,2054.57l-2.95 404.02c905.92,-33.73 1650.61,-811.43 1651.08,-1745.32 0.47,-941.41 -742.17,-1699.63 -1650.23,-1745.3l-0.35 2645.61z"/>
+    </g>
   </g>
 </svg>
