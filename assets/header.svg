@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="Venkata Vivek Ghanta — Web Development, Cloud Computing, Digital Solutions — Co-Founder at Magni Digitech">
   <defs>
-    <linearGradient id="navyBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B132B"/>
-      <stop offset="55%" stop-color="#111A30"/>
-      <stop offset="100%" stop-color="#1C2541"/>
+    <linearGradient id="brandBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="60%" stop-color="#14161D"/>
+      <stop offset="100%" stop-color="#1C1917"/>
     </linearGradient>
-    <linearGradient id="blueAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3B82F6"/>
-      <stop offset="100%" stop-color="#60A5FA"/>
+    <linearGradient id="brandAccent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C2302A"/>
+      <stop offset="100%" stop-color="#FFCC29"/>
     </linearGradient>
     <pattern id="subtleGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.75" opacity="0.65"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#262626" stroke-width="0.75" opacity="0.65"/>
     </pattern>
   </defs>
 
   <!-- Card Container -->
-  <rect width="900" height="220" rx="12" fill="url(#navyBg)"/>
+  <rect width="900" height="220" rx="12" fill="url(#brandBg)"/>
   <rect width="900" height="220" rx="12" fill="url(#subtleGrid)"/>
-  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="11.25" fill="none" stroke="#2A3B5C" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="11.25" fill="none" stroke="#3F2E28" stroke-width="1.5"/>
 
   <!-- Left Vertical Accent -->
-  <rect x="40" y="42" width="4" height="136" rx="2" fill="url(#blueAccent)"/>
+  <rect x="40" y="42" width="4" height="136" rx="2" fill="url(#brandAccent)"/>
 
   <!-- Eyebrow -->
-  <text x="60" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#60A5FA">
+  <text x="60" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#FFCC29">
     EDINBURGH, UNITED KINGDOM  ·  MSC IN INFORMATION TECHNOLOGY
   </text>
 
@@ -33,20 +33,20 @@
   </text>
 
   <!-- Primary Tagline -->
-  <text x="60" y="136" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#CBD5E1">
+  <text x="60" y="136" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#D1D5DB">
     Web Development  |  Cloud Computing  |  Digital Solutions
   </text>
 
   <!-- Role Pill -->
-  <rect x="60" y="154" width="246" height="28" rx="6" fill="#16223F" stroke="#2D4A7C" stroke-width="1"/>
-  <circle cx="75" cy="168" r="3.5" fill="#3B82F6"/>
-  <text x="87" y="172.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">
+  <rect x="60" y="154" width="246" height="28" rx="6" fill="#1F1616" stroke="#C2302A" stroke-width="1"/>
+  <circle cx="75" cy="168" r="3.5" fill="#FFCC29"/>
+  <text x="87" y="172.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F3F4F6">
     Co-Founder at Magni Digitech
   </text>
 
   <!-- Official Magni Digitech Logo on Right -->
   <g transform="translate(748, 56)">
-    <rect x="0" y="0" width="108" height="108" rx="14" fill="#0F172A" stroke="#2A3B5C" stroke-width="1.5"/>
+    <rect x="0" y="0" width="108" height="108" rx="14" fill="#111318" stroke="#3F2E28" stroke-width="1.5"/>
     <g transform="translate(8, 8) scale(0.0184)" fill-rule="evenodd" clip-rule="evenodd">
       <path fill="#C2302A" d="M1625.8 1708.29l-348.09 -439.43c-51.09,19.05 -55.03,31.58 -87.96,75.26 -87.28,115.76 -107.52,126.83 -199.95,279.87 -635,1051.33 72.94,2560.37 1416.73,2621.4l-1.21 -403.49c-927.78,-82.98 -1464.94,-984.65 -1159.15,-1820.44l40.93 -71.81c84.81,78.31 273.58,376.63 358.86,416.47l350.7 -437.47 0.39 1468.07 404.31 2.89 5.27 -2638.01 -53.91 52.35c-19.53,23.3 -28,36.97 -49.36,63.31 -97.62,120.39 -623.23,793.63 -677.56,831.04z"/>
       <path fill="#FFCC29" d="M2595.15 3400.22l406.78 -1.87 2.76 -2140.88c246,74.39 498.64,318.8 632.93,529.16 524.17,821.1 -3.74,1977.69 -1040.01,2054.57l-2.95 404.02c905.92,-33.73 1650.61,-811.43 1651.08,-1745.32 0.47,-941.41 -742.17,-1699.63 -1650.23,-1745.3l-0.35 2645.61z"/>

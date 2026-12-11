@@ -4,10 +4,10 @@
   </a>
 
   <p>
-    <a href="https://www.linkedin.com/in/ghantavenkatavivek/"><img src="https://img.shields.io/badge/LinkedIn-Venkata_Vivek_Ghanta-0B132B?style=flat-square&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
-    <a href="https://magnidigitech.com"><img src="https://img.shields.io/badge/Website-magnidigitech.com-0B132B?style=flat-square&logo=googlechrome&logoColor=60A5FA" alt="Website" /></a>
-    <a href="mailto:ghantavenkatavivek@gmail.com"><img src="https://img.shields.io/badge/Email-ghantavenkatavivek%40gmail.com-0B132B?style=flat-square&logo=gmail&logoColor=60A5FA" alt="Email" /></a>
-    <img src="https://img.shields.io/badge/Location-Edinburgh%2C%20UK-1C2541?style=flat-square&logo=pinboard&logoColor=FFFFFF" alt="Edinburgh, UK" />
+    <a href="https://www.linkedin.com/in/ghantavenkatavivek/"><img src="https://img.shields.io/badge/LinkedIn-Venkata_Vivek_Ghanta-C2302A?style=flat-square&logo=linkedin&logoColor=FFCC29" alt="LinkedIn" /></a>
+    <a href="https://magnidigitech.com"><img src="https://img.shields.io/badge/Website-magnidigitech.com-14161D?style=flat-square&logo=googlechrome&logoColor=FFCC29" alt="Website" /></a>
+    <a href="mailto:ghantavenkatavivek@gmail.com"><img src="https://img.shields.io/badge/Email-ghantavenkatavivek%40gmail.com-C2302A?style=flat-square&logo=gmail&logoColor=FFCC29" alt="Email" /></a>
+    <img src="https://img.shields.io/badge/Location-Edinburgh%2C%20UK-14161D?style=flat-square&logo=pinboard&logoColor=FFCC29" alt="Edinburgh, UK" />
   </p>
 </div>
 
@@ -31,64 +31,64 @@ As **Co-Founder of Magni Digitech Private Limited**, I design and deliver produc
   <tr>
     <td width="180"><strong>Frontend</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/React-0B132B?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-0B132B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-      <img src="https://img.shields.io/badge/TypeScript-0B132B?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript-0B132B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-0B132B?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Bootstrap-0B132B?style=flat-square&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" />
-      <img src="https://img.shields.io/badge/Vite-0B132B?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
-      <img src="https://img.shields.io/badge/HTML5-0B132B?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-0B132B?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
+      <img src="https://img.shields.io/badge/React-14161D?style=flat-square&logo=react&logoColor=FFCC29" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-14161D?style=flat-square&logo=nextdotjs&logoColor=FFCC29" alt="Next.js" />
+      <img src="https://img.shields.io/badge/TypeScript-14161D?style=flat-square&logo=typescript&logoColor=FFCC29" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-14161D?style=flat-square&logo=javascript&logoColor=FFCC29" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-14161D?style=flat-square&logo=tailwindcss&logoColor=FFCC29" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Bootstrap-14161D?style=flat-square&logo=bootstrap&logoColor=FFCC29" alt="Bootstrap" />
+      <img src="https://img.shields.io/badge/Vite-14161D?style=flat-square&logo=vite&logoColor=FFCC29" alt="Vite" />
+      <img src="https://img.shields.io/badge/HTML5-14161D?style=flat-square&logo=html5&logoColor=FFCC29" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-14161D?style=flat-square&logo=css3&logoColor=FFCC29" alt="CSS3" />
     </td>
   </tr>
   <tr>
     <td><strong>Backend</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/Node.js-0B132B?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-0B132B?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express.js" />
-      <img src="https://img.shields.io/badge/PHP-0B132B?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
-      <img src="https://img.shields.io/badge/Prisma-0B132B?style=flat-square&logo=prisma&logoColor=FFFFFF" alt="Prisma" />
-      <img src="https://img.shields.io/badge/REST_APIs-0B132B?style=flat-square&logo=openapiinitiative&logoColor=6BA539" alt="REST APIs" />
-      <img src="https://img.shields.io/badge/WebSockets-0B132B?style=flat-square&logo=socketdotio&logoColor=FFFFFF" alt="WebSockets" />
+      <img src="https://img.shields.io/badge/Node.js-14161D?style=flat-square&logo=nodedotjs&logoColor=FFCC29" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express.js-14161D?style=flat-square&logo=express&logoColor=FFCC29" alt="Express.js" />
+      <img src="https://img.shields.io/badge/PHP-14161D?style=flat-square&logo=php&logoColor=FFCC29" alt="PHP" />
+      <img src="https://img.shields.io/badge/Prisma-14161D?style=flat-square&logo=prisma&logoColor=FFCC29" alt="Prisma" />
+      <img src="https://img.shields.io/badge/REST_APIs-14161D?style=flat-square&logo=openapiinitiative&logoColor=FFCC29" alt="REST APIs" />
+      <img src="https://img.shields.io/badge/WebSockets-14161D?style=flat-square&logo=socketdotio&logoColor=FFCC29" alt="WebSockets" />
     </td>
   </tr>
   <tr>
     <td><strong>Database</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-0B132B?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MySQL-0B132B?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
-      <img src="https://img.shields.io/badge/Supabase-0B132B?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
-      <img src="https://img.shields.io/badge/SQL-0B132B?style=flat-square&logo=sqlite&logoColor=60A5FA" alt="SQL" />
-      <img src="https://img.shields.io/badge/phpMyAdmin-0B132B?style=flat-square&logo=phpmyadmin&logoColor=6C78AF" alt="phpMyAdmin" />
+      <img src="https://img.shields.io/badge/PostgreSQL-14161D?style=flat-square&logo=postgresql&logoColor=FFCC29" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MySQL-14161D?style=flat-square&logo=mysql&logoColor=FFCC29" alt="MySQL" />
+      <img src="https://img.shields.io/badge/Supabase-14161D?style=flat-square&logo=supabase&logoColor=FFCC29" alt="Supabase" />
+      <img src="https://img.shields.io/badge/SQL-14161D?style=flat-square&logo=sqlite&logoColor=FFCC29" alt="SQL" />
+      <img src="https://img.shields.io/badge/phpMyAdmin-14161D?style=flat-square&logo=phpmyadmin&logoColor=FFCC29" alt="phpMyAdmin" />
     </td>
   </tr>
   <tr>
     <td><strong>Cloud &amp; DevOps</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/Microsoft_Azure-0B132B?style=flat-square&logo=microsoftazure&logoColor=0078D4" alt="Microsoft Azure" />
-      <img src="https://img.shields.io/badge/Docker-0B132B?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
-      <img src="https://img.shields.io/badge/VPS_Hosting-0B132B?style=flat-square&logo=linux&logoColor=FCC624" alt="VPS Hosting" />
-      <img src="https://img.shields.io/badge/Hostinger-0B132B?style=flat-square&logo=hostinger&logoColor=673DE6" alt="Hostinger" />
-      <img src="https://img.shields.io/badge/Git-0B132B?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-0B132B?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
+      <img src="https://img.shields.io/badge/Microsoft_Azure-C2302A?style=flat-square&logo=microsoftazure&logoColor=FFCC29" alt="Microsoft Azure" />
+      <img src="https://img.shields.io/badge/Docker-C2302A?style=flat-square&logo=docker&logoColor=FFCC29" alt="Docker" />
+      <img src="https://img.shields.io/badge/VPS_Hosting-C2302A?style=flat-square&logo=linux&logoColor=FFCC29" alt="VPS Hosting" />
+      <img src="https://img.shields.io/badge/Hostinger-C2302A?style=flat-square&logo=hostinger&logoColor=FFCC29" alt="Hostinger" />
+      <img src="https://img.shields.io/badge/Git-C2302A?style=flat-square&logo=git&logoColor=FFCC29" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-C2302A?style=flat-square&logo=github&logoColor=FFCC29" alt="GitHub" />
     </td>
   </tr>
   <tr>
     <td><strong>CMS &amp; E-Commerce</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/WordPress-0B132B?style=flat-square&logo=wordpress&logoColor=21759B" alt="WordPress" />
-      <img src="https://img.shields.io/badge/WooCommerce-0B132B?style=flat-square&logo=woocommerce&logoColor=96588A" alt="WooCommerce" />
-      <img src="https://img.shields.io/badge/Sanity_CMS-0B132B?style=flat-square&logo=sanity&logoColor=F03E2F" alt="Sanity CMS" />
+      <img src="https://img.shields.io/badge/WordPress-14161D?style=flat-square&logo=wordpress&logoColor=FFCC29" alt="WordPress" />
+      <img src="https://img.shields.io/badge/WooCommerce-14161D?style=flat-square&logo=woocommerce&logoColor=FFCC29" alt="WooCommerce" />
+      <img src="https://img.shields.io/badge/Sanity_CMS-14161D?style=flat-square&logo=sanity&logoColor=FFCC29" alt="Sanity CMS" />
     </td>
   </tr>
   <tr>
     <td><strong>Mobile &amp; Real-Time</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/Capacitor-0B132B?style=flat-square&logo=capacitor&logoColor=119EFF" alt="Capacitor" />
-      <img src="https://img.shields.io/badge/PWA-0B132B?style=flat-square&logo=pwa&logoColor=5A0FC8" alt="Progressive Web Apps" />
-      <img src="https://img.shields.io/badge/WebRTC-0B132B?style=flat-square&logo=webrtc&logoColor=FFFFFF" alt="WebRTC" />
-      <img src="https://img.shields.io/badge/LiveKit-0B132B?style=flat-square&logo=livekit&logoColor=60A5FA" alt="LiveKit" />
+      <img src="https://img.shields.io/badge/Capacitor-C2302A?style=flat-square&logo=capacitor&logoColor=FFCC29" alt="Capacitor" />
+      <img src="https://img.shields.io/badge/PWA-C2302A?style=flat-square&logo=pwa&logoColor=FFCC29" alt="Progressive Web Apps" />
+      <img src="https://img.shields.io/badge/WebRTC-C2302A?style=flat-square&logo=webrtc&logoColor=FFCC29" alt="WebRTC" />
+      <img src="https://img.shields.io/badge/LiveKit-C2302A?style=flat-square&logo=livekit&logoColor=FFCC29" alt="LiveKit" />
     </td>
   </tr>
 </table>
