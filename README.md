@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://magnidigitech.com">
-    <img src="./assets/header.svg" alt="Venkata Vivek Ghanta — Web Development | Cloud Computing | Digital Solutions — Co-Founder at Magni Digitech" width="100%" />
+    <img src="./assets/header.svg" alt="Venkata Vivek Ghanta — Web Development | Cloud Computing | Digital Solutions — Founder at Magni Digitech" width="100%" />
   </a>
 
   <p>
@@ -17,7 +17,7 @@
 
 I am a full-stack software engineer and cloud practitioner with a **Master of Science in Information Technology** from the **University of Cincinnati** (USA), currently based in **Edinburgh, United Kingdom**.
 
-As **Co-Founder of Magni Digitech Private Limited**, I design and deliver production web applications, CMS platforms, REST APIs, and database-driven business systems for clients across **India and Canada**. Previously, as an **Azure Administrator at the University of Cincinnati**, I built REST API automation templates and optimised cloud SQL and multi-user compute infrastructure.
+As **Founder of Magni Digitech Private Limited**, I design and deliver production web applications, CMS platforms, REST APIs, and database-driven business systems for clients across **India and Canada**. Previously, as an **Azure Administrator at the University of Cincinnati**, I built REST API automation templates and optimised cloud SQL and multi-user compute infrastructure.
 
 - **Full-Stack & API Engineering:** End-to-end TypeScript and JavaScript applications (`Next.js`, `React`, `Node.js`, `Express.js`) backed by `PostgreSQL` (`Prisma`, `Supabase`) and `MySQL`.
 - **Cloud, VPS & Containerisation:** Microsoft Azure administration, `Docker` / `Docker Compose` deployments, and managed VPS hosting.
@@ -200,7 +200,7 @@ Key technical repositories analysed under [`github.com/magnidigitech`](https://g
 
 ### Professional Experience
 
-**Co-Founder — Magni Digitech Private Limited** · *January 2024 – Present*
+**Founder — Magni Digitech Private Limited** · *January 2024 – Present*
 - Supported **30+ clients** and managed **15 brand accounts** across **India and Canada**.
 - Led a **7-member multidisciplinary team** delivering full-stack web applications, CMS/e-commerce platforms, and digital marketing solutions.
 - Oversaw technical architecture, VPS/Docker deployments, database design, and client delivery.
